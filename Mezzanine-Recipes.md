@@ -1,17 +1,23 @@
-# Mezzanine
 
 ## Link a una Page
 
 Per valorizzare correttamente un `href` in modo che tenga conto - ad esempio - della lingua corrente occorre usare il tag `url`:
 
-```html
+```
+
+{% url 'page' '<slug della Page>' %}
+
+```
+
+Ad esempio:
+
+```
 
 {% url 'page' 'care-for-details' %}
 
 ```
 
-Un esempio completo:
-
+Un esempio completo di markup:
 
 ```html
 
@@ -22,6 +28,8 @@ Un esempio completo:
 ```
 
 ### Ulteriori dettagli
+
+#### Views
 
 Nella configurazione di Mezzanine la view della Page è configurata in questo modo:
 
@@ -38,5 +46,6 @@ urlpatterns = patterns("mezzanine.pages.views",
  
 ```
 
+#### try_url
 
-http://mezzanine.jupo.org/docs/packages.html#mezzanine.core.templatetags.mezzanine_tags.try_url
+Mezzanine offre il tag [`try_url`](http://mezzanine.jupo.org/docs/packages.html#mezzanine.core.templatetags.mezzanine_tags.try_url), una variante del tag `url` di Django.
