@@ -1,5 +1,3 @@
-# git
-
 ## Configuration
 
 Configure user information for all local repositories.
