@@ -24,6 +24,8 @@ $ git config --global color.ui auto
 
 $ git config --global alias.s "status -s"
 
+$ git config --global alias.ll "log --oneline --decorate"
+
 ```
 
 ### Editor
@@ -95,3 +97,12 @@ Create a new branch:
 	$ git branch
 	  backbonejs
 	* master
+
+
+## Info
+
+```bash
+
+$ git log --oneline --decorate
+
+```
