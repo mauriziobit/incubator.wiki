@@ -1,3 +1,29 @@
+## Link comuni
+
+Come costruire le URL di uso più comune per le app di Mezzanine e Cartridge.
+
+### mezzanine.accounts
+
+```
+
+{% url 'login' %}
+
+{% url 'logout' %}
+
+{% url 'account_redirect' %}
+```
+
+
+### cartridge.shop
+
+```
+
+{% url 'shop_cart' %}
+
+{% url 'page' 'shop' %}
+
+```
+
 
 ## Link a una Page
 
