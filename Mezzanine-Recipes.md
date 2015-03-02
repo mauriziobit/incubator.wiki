@@ -75,3 +75,18 @@ urlpatterns = patterns("mezzanine.pages.views",
 #### try_url
 
 Mezzanine offre il tag [`try_url`](http://mezzanine.jupo.org/docs/packages.html#mezzanine.core.templatetags.mezzanine_tags.try_url), una variante del tag `url` di Django.
+
+
+## Blog
+
+```
+BLOG_SLUG='news'
+```
+
+### urls.py
+
+```
+{% url 'blog_post_list' %}
+```
+
+
